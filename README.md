@@ -75,7 +75,7 @@ The tool is **defensive**, **educational**, and fully compatible with **Kali Lin
 
 ### Termux Root/No Root
 * pkg install python git -y
-* git clone https://github.com/YOUR_USERNAME/MetaTrace.git
+* git clone https://github.com/V0ID-D3A6/MetaTrace.git
 * cd MetaTrace
 * pip install .
 
