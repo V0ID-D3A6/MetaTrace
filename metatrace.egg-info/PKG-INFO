@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: metatrace
+Version: 1.0.0
+Summary: Metadata Intelligence Tool for OSINT, OPSEC and forensic awareness
+Author: V0ID-D3A6
+Author-email: V0IDD3A6@proton.me
+Requires-Python: >=3.10
+Requires-Dist: exifread
+Requires-Dist: PyPDF2
+Requires-Dist: python-docx
+Requires-Dist: mutagen
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
