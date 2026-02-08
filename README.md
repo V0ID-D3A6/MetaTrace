@@ -143,8 +143,6 @@ MIT License
 
 ## Author
 V0ID-D3A6  
-GitHub: https://github.com/V0ID-D3A6
-Instagram: https://www.instagram.com/v0id_d3a6?igsh=MW4wNnh2ejB4ZXZxcw==
 
 MetaTrace is developed as an independent OSINT and forensic awareness project,
 focused on metadata intelligence, privacy analysis, and OPSEC education.
